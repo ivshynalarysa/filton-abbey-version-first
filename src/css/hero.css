@@ -1,0 +1,182 @@
+
+
+.hero {
+   padding: 16px 0 50px;
+}
+.hero-description {
+    display: flex;
+    flex-direction: column;
+    width: 228px;
+    margin-top: 20px;
+    align-items: center;
+}
+.hero-title {
+    
+    font-family: var(--second-family);
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 121%;
+    color: var(--green-color);
+    margin-bottom: 20px;
+    
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: translateX(-600px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.hero-color {
+    color: var(--black-color);
+}
+
+.hero-img-container {
+    box-shadow: 4px 4px 0 0 var(--green-color);
+}
+
+.hero-text {
+    display: none;
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(600px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hero-button {
+   border: 1px solid var(--green-color);
+   padding: 10px;
+   width: 250px;
+   height: 60px;
+   font-weight: 700;
+   font-size: 24px;
+   line-height: 150%;
+   letter-spacing: 0.02em;
+   text-align: center;
+   color: var(--green-color);
+   background-image: url('/img/header/puppytalesphotos-puppytales.gif'); /* Doge PNG з прозорим фоном */
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: zoomOut  1.5s ease-in-out forwards;
+  opacity: 0;
+}
+
+@keyframes zoomOut {
+    from {
+        opacity: 0;
+        transform: translateY(1000px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-button:hover {
+    
+    
+    transform: translateY(-2px);
+    box-shadow: -4px 4px 0 0 var(--green-color);
+    transition: all 0.3s ease-in-out;
+    background-image: url('/img/header/dog-cute.gif'); /* Doge PNG з прозорим фоном */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.hero-container {
+    display: flex;
+    flex-direction:column-reverse;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+}
+
+@media screen and (min-width: 768px) {
+    .hero {
+        padding: 34px 0;
+    }
+    .hero-title {
+    
+    
+    font-size: 140px;
+    line-height: 107%;
+    color: var(--green-color);
+    margin-bottom: 50px;
+     animation: zoomIn  4.5s ease-in-out forwards;
+     opacity: 0;
+}
+.hero-description {
+    width: 688px;
+    
+    margin-top: 0;
+    padding: 34px  0;
+    align-items: flex-start;
+    
+}
+.hero-text {
+    display: flex;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 160%;
+    margin-bottom: 50px;
+    animation: slideInUp  5s ease-in-out forwards;
+     opacity: 0;
+}
+.hero-container {
+    
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    
+  
+    
+}
+.hero-button {
+  
+    animation: zoomOut  2s ease-in-out forwards;
+  
+}
+.hero-button:hover {
+    background-image: url(''); /* Doge PNG з прозорим фоном */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+}
+
+@media screen and (min-width: 1280px) {
+    .hero {
+        padding: 54px 0;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
